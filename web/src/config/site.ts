@@ -9,6 +9,6 @@ export const SITE_TITLE = "みらい議会＠一宮市";
 export const HERO_IMAGE_PATH = "/images/hero-ichinomiya.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "乙川と一宮城、桜を望む一宮市らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-22";
-export const NEXT_UPDATE = "2026-12-29";
+  "川と神社の門、大木を望む一宮市らしい風景のイラスト";
+export const LAST_UPDATED = "2026-12-29";
+export const NEXT_UPDATE = "2027-01-05";
